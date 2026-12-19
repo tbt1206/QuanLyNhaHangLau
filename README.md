@@ -44,7 +44,7 @@ Ba form được nối thành một luồng: **Đặt bàn → Gọi món → Th
 
 Quy ước: ô trắng là ô nhập, ô xám là ô tự điền, dấu `*` là trường bắt buộc.
 
-Prototype Figma: _(dán liên kết Share của Figma vào đây)_
+Prototype Figma: https://www.figma.com/proto/UvluSibXq7cHekz8OWFU66/Form_DatBan?node-id=8-2&p=f&t=1UlA7Cqi5kLKuvEg-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A2
 
 ![Form Đặt bàn](design/frm_DatBan.png)
 ![Form Gọi món](design/frm_GoiMon.png)
