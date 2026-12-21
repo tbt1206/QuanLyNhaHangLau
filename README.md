@@ -47,7 +47,7 @@ Quy ước: ô trắng là ô nhập, ô xám là ô tự điền, dấu `*` là
 Prototype Figma: https://www.figma.com/proto/UvluSibXq7cHekz8OWFU66/Form_DatBan?node-id=8-2&p=f&t=1UlA7Cqi5kLKuvEg-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A2
 
 ![Form Đặt bàn](design/frm_DatBan.png)
-![Form Gọi món](design/frm_GoiMon(1).png)
+![Form Gọi món](design/frm_GoiMon.png)
 ![Form Thanh toán](design/frm_ThanhToan.png)
 
 ## Sơ đồ
